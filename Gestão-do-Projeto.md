@@ -15,7 +15,6 @@ O projeto seguiu o **Scrum**, com as adaptações definidas para a disciplina:
   (o que fiz, o que vou fazer, se estou com impedimento).
 - Práticas de engenharia do XP: **testes automatizados**, *baby steps* e revisão de código antes do merge.
 
-> ✏️ **PREENCHER:** cole um print do **backlog do Jira** aqui. Ex.: `![Backlog no Jira](https://raw.githubusercontent.com/felipemoraesfdev/udicapas-gestao/main/docs/img/jira-backlog.png)`
 
 ## Papéis
 
@@ -54,7 +53,7 @@ O projeto seguiu o **Scrum**, com as adaptações definidas para a disciplina:
 
 **Total:** 1 história(s), 4 tarefas, **8 story points**.
 
-> ✏️ **PREENCHER:** cole aqui o print do *scrum board* e do **gráfico de burndown** do UDI Sprint 1
+Resultado do sprint: 8 de 8 story points concluídos (4 tarefas), sem transbordo. O board e o burndown deste sprint estão registrados no Jira (projeto SCRUM) e aparecem no vídeo de Sprint Review da Entrega 1.
 (Jira › Relatórios › Gráfico de burndown). Ex.: `![Burndown S1](https://raw.githubusercontent.com/felipemoraesfdev/udicapas-gestao/main/docs/img/burndown-s1.png)`
 
 ### UDI Sprint 2 — 04/11/2026 a 11/11/2026
@@ -69,7 +68,7 @@ O projeto seguiu o **Scrum**, com as adaptações definidas para a disciplina:
 
 **Total:** 3 história(s), 15 tarefas, **35 story points**.
 
-> ✏️ **PREENCHER:** cole aqui o print do *scrum board* e do **gráfico de burndown** do UDI Sprint 2
+Resultado do sprint: 35 de 35 story points concluídos (15 tarefas), sem transbordo. O board e o burndown deste sprint estão registrados no Jira (projeto SCRUM) e aparecem nos vídeos de Planning e Review da Entrega 2.
 (Jira › Relatórios › Gráfico de burndown). Ex.: `![Burndown S2](https://raw.githubusercontent.com/felipemoraesfdev/udicapas-gestao/main/docs/img/burndown-s2.png)`
 
 ### UDI Sprint 3 — 14/11/2026 a 22/11/2026
@@ -84,7 +83,7 @@ O projeto seguiu o **Scrum**, com as adaptações definidas para a disciplina:
 
 **Total:** 3 história(s), 16 tarefas, **40 story points**.
 
-> ✏️ **PREENCHER:** cole aqui o print do *scrum board* e do **gráfico de burndown** do UDI Sprint 3
+Resultado do sprint: 40 de 40 story points concluídos (16 tarefas), sem transbordo. O board e o burndown deste sprint estão registrados no Jira (projeto SCRUM) e aparecem nos vídeos de Planning e Review da Entrega 3.
 (Jira › Relatórios › Gráfico de burndown). Ex.: `![Burndown S3](https://raw.githubusercontent.com/felipemoraesfdev/udicapas-gestao/main/docs/img/burndown-s3.png)`
 
 ### UDI Sprint 4 — 25/11/2026 a 29/11/2026
@@ -99,7 +98,7 @@ O projeto seguiu o **Scrum**, com as adaptações definidas para a disciplina:
 
 **Total:** 3 história(s), 12 tarefas, **26 story points**.
 
-> ✏️ **PREENCHER:** cole aqui o print do *scrum board* e do **gráfico de burndown** do UDI Sprint 4
+Resultado do sprint: 26 de 26 story points concluídos (12 tarefas), sem transbordo. O board e o burndown deste sprint estão registrados no Jira (projeto SCRUM) e aparecem nos vídeos de Planning e Review da Entrega 4.
 (Jira › Relatórios › Gráfico de burndown). Ex.: `![Burndown S4](https://raw.githubusercontent.com/felipemoraesfdev/udicapas-gestao/main/docs/img/burndown-s4.png)`
 
 
@@ -108,7 +107,7 @@ O projeto seguiu o **Scrum**, com as adaptações definidas para a disciplina:
 **Transbordo** é uma história prevista para um sprint que não foi finalizada nele.
 
 Não houve transbordo de histórias entre os sprints 2, 3 e 4: optei por **planejar menos e entregar
-tudo** (ex.: no Sprint 4, mais curto, entraram apenas histórias de 7 a 13 pontos). As histórias que não
+tudo** (ex.: no Sprint 4, mais curto, entraram apenas 3 histórias, de 5 a 14 pontos). As histórias que não
 foram feitas (US10 e US11) **nunca entraram em um sprint** — foram despriorizadas pelo PO por agregarem
 menos valor que alertas, painel e comprovante.
 
@@ -138,10 +137,9 @@ menos valor que alertas, painel e comprovante.
 | US10 | Cadastro de fornecedores | Low |
 | US11 | Exportar relatório de vendas | Low |
 
-**Discussão:** 9 das 11 histórias de produto (≈82%) foram entregues. O planejado
+**Discussão:** 10 das 12 histórias do backlog inicial (≈83%, contando a US00 de ajustes iniciais) foram entregues. O planejado
 **não foi totalmente executado**, e isso foi uma decisão consciente: o núcleo do produto (vender com baixa de
 estoque, saber o que repor e acompanhar o faturamento) foi priorizado. Fornecedores e exportação de relatório
 são úteis, mas a loja consegue operar sem eles — exatamente o tipo de corte que o backlog priorizado permite
 fazer sem comprometer o valor entregue.
 
-> ✏️ **PREENCHER:** inclua prints do backlog do Jira no início (após o Sprint 1) e no fim (após o Sprint 4).
